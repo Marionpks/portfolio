@@ -1,0 +1,161 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fc;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    padding: 2.5rem 1rem;
+    background: linear-gradient(135deg, #004e92, #000428);
+    color: white;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+
+.header a {
+    color: #cde9ff;
+    text-decoration: none;
+}
+
+.header a:hover {
+    text-decoration: underline;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #111827;
+    text-align: center;
+    padding: 0.8rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 1rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #3b82f6;
+}
+
+/* Main Content */
+.content {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+section {
+    background: white;
+    margin-bottom: 2rem;
+    padding: 1.5rem 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+h2 {
+    color: #004e92;
+    margin-bottom: 1rem;
+    border-left: 5px solid #3b82f6;
+    padding-left: 10px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+ul li {
+    margin-bottom: 0.8rem;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: #111827;
+    color: white;
+    font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 2rem;
+    }
+    nav a {
+        display: block;
+        margin: 0.5rem 0;
+    }
+    section {
+        padding: 1.2rem;
+    }
+}
+
+/* Fade animations */
+.fade-out {
+    opacity: 0;
+    transition: opacity 0.25s ease-out;
+}
+.fade-in {
+    opacity: 1;
+    transition: opacity 0.25s ease-in;
+}
+
+/* Active nav link */
+nav a.active {
+    color: #3b82f6;
+    font-weight: 600;
+}
+
+/* Dark mode */
+body.dark {
+    background-color: #0f172a;
+    color: #e2e8f0;
+}
+body.dark section {
+    background: #1e293b;
+    box-shadow: 0 4px 15px rgba(255,255,255,0.05);
+}
+body.dark nav {
+    background: #020617;
+}
+body.dark footer {
+    background: #020617;
+}
+
+/* Dark mode button */
+.dark-toggle {
+    background: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: 500;
+}
